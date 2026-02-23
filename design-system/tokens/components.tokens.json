@@ -1,0 +1,113 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Component-level design tokens — buttons, inputs, filters, cards",
+
+  "component": {
+
+    "button": {
+      "$description": "Button component tokens",
+
+      "primary": {
+        "bg": { "$type": "color", "$value": "{color.semantic.primary}" },
+        "bg-hover": { "$type": "color", "$value": "{color.semantic.primary-hover}" },
+        "bg-active": { "$type": "color", "$value": "{color.semantic.primary-active}" },
+        "text": { "$type": "color", "$value": "{color.semantic.text-inverse}" },
+        "border-radius": { "$type": "dimension", "$value": "{radius.md}" },
+        "padding-x": { "$type": "dimension", "$value": "{spacing.4}" },
+        "padding-y": { "$type": "dimension", "$value": "{spacing.2}" },
+        "font-size": { "$type": "dimension", "$value": "{font.size.sm}" },
+        "font-weight": { "$type": "fontWeight", "$value": "{font.weight.medium}" }
+      },
+
+      "secondary": {
+        "bg": { "$type": "color", "$value": "transparent" },
+        "bg-hover": { "$type": "color", "$value": "{color.palette.gray.100}" },
+        "text": { "$type": "color", "$value": "{color.semantic.primary}" },
+        "border": { "$type": "color", "$value": "{color.semantic.primary}" },
+        "border-radius": { "$type": "dimension", "$value": "{radius.md}" },
+        "padding-x": { "$type": "dimension", "$value": "{spacing.4}" },
+        "padding-y": { "$type": "dimension", "$value": "{spacing.2}" }
+      },
+
+      "danger": {
+        "bg": { "$type": "color", "$value": "{color.semantic.danger}" },
+        "bg-hover": { "$type": "color", "$value": "{color.semantic.danger-hover}" },
+        "text": { "$type": "color", "$value": "{color.semantic.text-inverse}" },
+        "border-radius": { "$type": "dimension", "$value": "{radius.md}" }
+      },
+
+      "ghost": {
+        "bg": { "$type": "color", "$value": "transparent" },
+        "bg-hover": { "$type": "color", "$value": "{color.palette.gray.100}" },
+        "text": { "$type": "color", "$value": "{color.semantic.text-primary}" },
+        "border-radius": { "$type": "dimension", "$value": "{radius.md}" }
+      },
+
+      "size": {
+        "sm": {
+          "height": { "$type": "dimension", "$value": { "value": 32, "unit": "px" } },
+          "padding-x": { "$type": "dimension", "$value": "{spacing.3}" },
+          "font-size": { "$type": "dimension", "$value": "{font.size.xs}" }
+        },
+        "md": {
+          "height": { "$type": "dimension", "$value": { "value": 40, "unit": "px" } },
+          "padding-x": { "$type": "dimension", "$value": "{spacing.4}" },
+          "font-size": { "$type": "dimension", "$value": "{font.size.sm}" }
+        },
+        "lg": {
+          "height": { "$type": "dimension", "$value": { "value": 48, "unit": "px" } },
+          "padding-x": { "$type": "dimension", "$value": "{spacing.6}" },
+          "font-size": { "$type": "dimension", "$value": "{font.size.base}" }
+        }
+      }
+    },
+
+    "input": {
+      "$description": "Text input / select tokens",
+      "bg": { "$type": "color", "$value": "{color.semantic.bg-primary}" },
+      "border": { "$type": "color", "$value": "{color.semantic.border-default}" },
+      "border-hover": { "$type": "color", "$value": "{color.semantic.border-hover}" },
+      "border-focus": { "$type": "color", "$value": "{color.semantic.border-focus}" },
+      "border-error": { "$type": "color", "$value": "{color.semantic.danger}" },
+      "text": { "$type": "color", "$value": "{color.semantic.text-primary}" },
+      "placeholder": { "$type": "color", "$value": "{color.semantic.text-disabled}" },
+      "border-radius": { "$type": "dimension", "$value": "{radius.md}" },
+      "padding-x": { "$type": "dimension", "$value": "{spacing.3}" },
+      "padding-y": { "$type": "dimension", "$value": "{spacing.2}" },
+      "height": { "$type": "dimension", "$value": { "value": 40, "unit": "px" } }
+    },
+
+    "filter": {
+      "$description": "Filter chip / tag tokens",
+      "bg": { "$type": "color", "$value": "{color.palette.gray.100}" },
+      "bg-active": { "$type": "color", "$value": "{color.semantic.primary-light}" },
+      "text": { "$type": "color", "$value": "{color.semantic.text-secondary}" },
+      "text-active": { "$type": "color", "$value": "{color.semantic.primary}" },
+      "border-active": { "$type": "color", "$value": "{color.semantic.primary}" },
+      "border-radius": { "$type": "dimension", "$value": "{radius.full}" },
+      "padding-x": { "$type": "dimension", "$value": "{spacing.3}" },
+      "padding-y": { "$type": "dimension", "$value": "{spacing.1}" },
+      "gap": { "$type": "dimension", "$value": "{spacing.2}" }
+    },
+
+    "card": {
+      "$description": "Card container tokens",
+      "bg": { "$type": "color", "$value": "{color.semantic.bg-primary}" },
+      "border": { "$type": "color", "$value": "{color.semantic.border-default}" },
+      "border-radius": { "$type": "dimension", "$value": "{radius.lg}" },
+      "padding": { "$type": "dimension", "$value": "{spacing.6}" },
+      "shadow": { "$type": "shadow", "$value": "{shadow.sm}" }
+    },
+
+    "income-badge": {
+      "$description": "Income estimate badge (+/- indicator)",
+      "positive-bg": { "$type": "color", "$value": "{color.semantic.success-light}" },
+      "positive-text": { "$type": "color", "$value": "{color.semantic.success}" },
+      "negative-bg": { "$type": "color", "$value": "{color.semantic.danger-light}" },
+      "negative-text": { "$type": "color", "$value": "{color.semantic.danger}" },
+      "border-radius": { "$type": "dimension", "$value": "{radius.sm}" },
+      "padding-x": { "$type": "dimension", "$value": "{spacing.2}" },
+      "padding-y": { "$type": "dimension", "$value": "{spacing.1}" }
+    }
+  }
+}

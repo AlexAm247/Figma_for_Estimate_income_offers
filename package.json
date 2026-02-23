@@ -1,0 +1,15 @@
+{
+  "name": "@alexam247/estimate-income-design-system",
+  "version": "1.0.0",
+  "description": "Design system and brand book for Estimate Income Offers projects",
+  "main": "design-system/build/output/js/tokens.js",
+  "scripts": {
+    "build:tokens": "style-dictionary build --config design-system/build/style-dictionary.config.json",
+    "clean": "rm -rf design-system/build/output"
+  },
+  "keywords": ["design-system", "design-tokens", "figma", "brand-book"],
+  "license": "MIT",
+  "devDependencies": {
+    "style-dictionary": "^4.0.0"
+  }
+}

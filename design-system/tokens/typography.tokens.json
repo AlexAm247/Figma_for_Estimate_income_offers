@@ -1,0 +1,114 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Typography tokens for Estimate Income Offers brand",
+
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "primary": { "$value": "Inter", "$description": "Main UI font" },
+      "mono": { "$value": "JetBrains Mono", "$description": "Code and numbers" }
+    },
+
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "medium": { "$value": 500 },
+      "semibold": { "$value": 600 },
+      "bold": { "$value": 700 }
+    },
+
+    "size": {
+      "$type": "dimension",
+      "xs": { "$value": { "value": 12, "unit": "px" } },
+      "sm": { "$value": { "value": 14, "unit": "px" } },
+      "base": { "$value": { "value": 16, "unit": "px" } },
+      "lg": { "$value": { "value": 18, "unit": "px" } },
+      "xl": { "$value": { "value": 20, "unit": "px" } },
+      "2xl": { "$value": { "value": 24, "unit": "px" } },
+      "3xl": { "$value": { "value": 30, "unit": "px" } },
+      "4xl": { "$value": { "value": 36, "unit": "px" } }
+    },
+
+    "lineHeight": {
+      "$type": "dimension",
+      "tight": { "$value": { "value": 1.25, "unit": "em" } },
+      "normal": { "$value": { "value": 1.5, "unit": "em" } },
+      "relaxed": { "$value": { "value": 1.75, "unit": "em" } }
+    }
+  },
+
+  "typography": {
+    "$type": "typography",
+
+    "heading-1": {
+      "$value": {
+        "fontFamily": "{font.family.primary}",
+        "fontSize": "{font.size.4xl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": "{font.lineHeight.tight}"
+      },
+      "$description": "Page title"
+    },
+    "heading-2": {
+      "$value": {
+        "fontFamily": "{font.family.primary}",
+        "fontSize": "{font.size.3xl}",
+        "fontWeight": "{font.weight.semibold}",
+        "lineHeight": "{font.lineHeight.tight}"
+      },
+      "$description": "Section title"
+    },
+    "heading-3": {
+      "$value": {
+        "fontFamily": "{font.family.primary}",
+        "fontSize": "{font.size.2xl}",
+        "fontWeight": "{font.weight.semibold}",
+        "lineHeight": "{font.lineHeight.tight}"
+      },
+      "$description": "Card / block title"
+    },
+    "body-large": {
+      "$value": {
+        "fontFamily": "{font.family.primary}",
+        "fontSize": "{font.size.lg}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.normal}"
+      }
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.family.primary}",
+        "fontSize": "{font.size.base}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.normal}"
+      },
+      "$description": "Default body text"
+    },
+    "body-small": {
+      "$value": {
+        "fontFamily": "{font.family.primary}",
+        "fontSize": "{font.size.sm}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.normal}"
+      }
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{font.family.primary}",
+        "fontSize": "{font.size.xs}",
+        "fontWeight": "{font.weight.medium}",
+        "lineHeight": "{font.lineHeight.normal}"
+      },
+      "$description": "Labels, hints, metadata"
+    },
+    "number-display": {
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontSize": "{font.size.2xl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": "{font.lineHeight.tight}"
+      },
+      "$description": "Large numbers: income amounts, totals"
+    }
+  }
+}

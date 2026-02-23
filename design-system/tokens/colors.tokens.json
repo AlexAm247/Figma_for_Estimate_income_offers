@@ -1,0 +1,96 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Color tokens for Estimate Income Offers brand",
+
+  "color": {
+    "$type": "color",
+
+    "palette": {
+      "$description": "Base color palette — source of truth for all color aliases",
+      "blue": {
+        "50": { "$value": "#EBF5FF" },
+        "100": { "$value": "#D6EBFF" },
+        "200": { "$value": "#ADD6FF" },
+        "300": { "$value": "#85C2FF" },
+        "400": { "$value": "#5CADFF" },
+        "500": { "$value": "#3399FF", "$description": "Primary brand blue" },
+        "600": { "$value": "#297ACC" },
+        "700": { "$value": "#1F5C99" },
+        "800": { "$value": "#143D66" },
+        "900": { "$value": "#0A1F33" }
+      },
+      "green": {
+        "50": { "$value": "#E6F9F0" },
+        "100": { "$value": "#CCF3E1" },
+        "200": { "$value": "#99E7C3" },
+        "300": { "$value": "#66DBA5" },
+        "400": { "$value": "#33CF87" },
+        "500": { "$value": "#00C369", "$description": "Success / positive income" },
+        "600": { "$value": "#009C54" },
+        "700": { "$value": "#00753F" },
+        "800": { "$value": "#004E2A" },
+        "900": { "$value": "#002715" }
+      },
+      "red": {
+        "50": { "$value": "#FFF0F0" },
+        "100": { "$value": "#FFD6D6" },
+        "200": { "$value": "#FFADAD" },
+        "300": { "$value": "#FF8585" },
+        "400": { "$value": "#FF5C5C" },
+        "500": { "$value": "#FF3333", "$description": "Error / negative income" },
+        "600": { "$value": "#CC2929" },
+        "700": { "$value": "#991F1F" },
+        "800": { "$value": "#661414" },
+        "900": { "$value": "#330A0A" }
+      },
+      "gray": {
+        "50": { "$value": "#F8F9FA" },
+        "100": { "$value": "#F1F3F5" },
+        "200": { "$value": "#E9ECEF" },
+        "300": { "$value": "#DEE2E6" },
+        "400": { "$value": "#CED4DA" },
+        "500": { "$value": "#ADB5BD" },
+        "600": { "$value": "#868E96" },
+        "700": { "$value": "#495057" },
+        "800": { "$value": "#343A40" },
+        "900": { "$value": "#212529" }
+      },
+      "orange": {
+        "500": { "$value": "#FF8C00", "$description": "Warning / attention" }
+      },
+      "white": { "$value": "#FFFFFF" },
+      "black": { "$value": "#000000" }
+    },
+
+    "semantic": {
+      "$description": "Semantic color tokens — use these in components",
+      "primary": { "$value": "{color.palette.blue.500}" },
+      "primary-hover": { "$value": "{color.palette.blue.600}" },
+      "primary-active": { "$value": "{color.palette.blue.700}" },
+      "primary-light": { "$value": "{color.palette.blue.50}" },
+
+      "success": { "$value": "{color.palette.green.500}" },
+      "success-hover": { "$value": "{color.palette.green.600}" },
+      "success-light": { "$value": "{color.palette.green.50}" },
+
+      "danger": { "$value": "{color.palette.red.500}" },
+      "danger-hover": { "$value": "{color.palette.red.600}" },
+      "danger-light": { "$value": "{color.palette.red.50}" },
+
+      "warning": { "$value": "{color.palette.orange.500}" },
+
+      "text-primary": { "$value": "{color.palette.gray.900}" },
+      "text-secondary": { "$value": "{color.palette.gray.600}" },
+      "text-disabled": { "$value": "{color.palette.gray.400}" },
+      "text-inverse": { "$value": "{color.palette.white}" },
+
+      "bg-primary": { "$value": "{color.palette.white}" },
+      "bg-secondary": { "$value": "{color.palette.gray.50}" },
+      "bg-tertiary": { "$value": "{color.palette.gray.100}" },
+
+      "border-default": { "$value": "{color.palette.gray.300}" },
+      "border-hover": { "$value": "{color.palette.gray.400}" },
+      "border-focus": { "$value": "{color.palette.blue.500}" }
+    }
+  }
+}
